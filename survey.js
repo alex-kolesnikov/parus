@@ -44,8 +44,8 @@ function terrain() {
     [
       [site.boothEast, -77],
       [site.wallX, -77],
-      [site.wallX, 38],
-      [site.wallEnd, 38],
+      [site.wallX, site.wallZ],
+      [site.wallEnd, site.wallZ],
     ],
     "#806d56",
     1.3,
@@ -54,6 +54,8 @@ function terrain() {
   g.fillStyle = "#786961";
   for (const r of [
     [-8, -20, 16, 50],
+    [site.south.west, 30, site.south.east-site.south.west, site.south.depth],
+    [.24,site.south.end,2.52,site.south.toe-site.south.end],
     [-18, -64, 27, 42],
     [86, -85, 16, 52],
     [-14, -121, 12, 20],
