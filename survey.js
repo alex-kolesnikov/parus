@@ -40,23 +40,14 @@ function terrain() {
   for (const [w, p] of site.paths)
     path(p, w >= 5 ? "#fffcef" : "#faf3d8", Math.max(w, 2));
   site.drawYard(g, "#bdb9ac");
-  path(
-    [
-      [site.boothEast, -77],
-      [site.wallX, -77],
-      [site.wallX, site.wallZ],
-      [site.wallEnd, site.wallZ],
-    ],
-    "#806d56",
-    1.3,
-  );
+  path(site.wallPath,"#806d56",1.3);
   for (const p of site.piers) path(p, "#604c39", 2.5);
   g.fillStyle = "#786961";
   for (const r of [
     [-8, -20, 16, 50],
     [site.south.west, 30, site.south.east-site.south.west, site.south.depth],
     [.24,site.south.end,2.52,site.south.toe-site.south.end],
-    [-18, -64, 27, 42],
+    [-17.8,-63.5,30.45,37],[-9,-26.5,14,6.6],
     [86, -85, 16, 52],
     [-14, -121, 12, 20],
     [0.15, -82, 11, 10],
