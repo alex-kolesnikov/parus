@@ -1,5 +1,6 @@
 <!doctype html><html lang="ru"><meta name="description" content="Летняя прогулка по санаторию «Парус» на берегу Матырского водохранилища."><meta name="referrer" content="no-referrer"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>Парус · Матырское водохранилище</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%231c3631'/%3E%3Cpath fill='%23fff7df' d='M22 1Q18 19 23 30H3Q15 20 22 1M25 10L37 30H26ZM3 33H38L32 37H10Z'/%3E%3C/svg%3E">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#203d39;color:#fffdf1;font:15px system-ui,Arial,sans-serif;overflow:hidden;user-select:none}#world{display:block;width:100vw;height:100dvh;touch-action:none;cursor:crosshair}button,a{color:inherit;font:inherit;cursor:pointer}button{border:0;background:none}button:hover,button:focus-visible{background:#ffffff28}svg{width:21px;height:21px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}#hud{position:fixed;inset:0;pointer-events:none;background:linear-gradient(#14272138,transparent 16%,transparent 77%,#101c2380);transition:opacity .4s}#hud>*{pointer-events:auto}.top{position:absolute;top:24px;left:28px;right:28px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font:italic 35px Georgia;text-shadow:0 2px 6px #0007}.brand svg{width:38px;height:38px;stroke:none;fill:currentColor}nav,#ride,#stick{border:1px solid #fff4;border-radius:32px;background:#132a29aa;backdrop-filter:blur(16px);display:flex;align-items:center;padding:4px}nav button{height:40px;min-width:42px;border-radius:24px}#open{padding:0 14px;display:flex;align-items:center;gap:9px}#label{position:absolute;bottom:32px;left:32px;text-shadow:0 2px 7px #0007}small{font:600 10px system-ui;letter-spacing:2.4px;text-transform:uppercase}h1{font:normal clamp(27px,3vw,48px) Georgia;margin:7px 0 0}.help{position:absolute;bottom:36px;right:32px;font-size:13px;text-align:right;line-height:2;color:#fffefa;text-shadow:0 1px 5px #000}kbd{font:500 12px system-ui;display:inline-block;background:#15291f77;border:1px solid #fff7;border-radius:5px;padding:1px 6px;margin-right:4px}#ride{position:absolute;bottom:119px;left:50%;transform:translateX(-50%);padding:13px 22px;white-space:nowrap}dialog{border:none;border-radius:22px;padding:24px;width:min(760px,96vw);max-height:92dvh;background:#f8f6ea;color:#1c3e35;box-shadow:0 18px 90px #071a1a66}dialog::backdrop{background:#10221fa3;backdrop-filter:blur(5px)}h2{font:30px Georgia;margin:0 0 15px}#close{float:right;font-size:26px}.grid{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}#map{border-radius:14px;width:100%;height:auto;align-self:center;cursor:pointer}.links button{display:flex;gap:12px;align-items:center;padding:7px;width:100%;text-align:left;border-radius:10px;font-size:14px}.links button:hover,#close:hover{background:#c9d8c8}.links i{font:12px system-ui;border-radius:50%;background:#20493e;color:white;display:grid;place-items:center;width:22px;height:22px}.links button.active i{background:#bc552c}p{font-size:13px;line-height:1.5;margin:12px 0 0}#stick{display:none;position:absolute;left:24px;bottom:102px;height:104px;width:104px;border-radius:50%;touch-action:none}#stick b{border-radius:50%;background:#ffffffe0;width:36px;height:36px;margin:auto}#load{position:fixed;inset:0;display:grid;place-items:center;font:italic 40px Georgia;background:#22463e}#load span{display:block;text-align:center}#load small{display:block;margin:20px} [hidden]{display:none!important}.off{opacity:0}.off *{pointer-events:none!important}
 @media(pointer:coarse){#stick{display:flex}.help{display:none}}@media(max-width:680px){.top{left:12px;right:12px;top:14px}.brand{font-size:23px;gap:5px}.brand svg{width:27px}.help{display:none}#label{left:20px;bottom:23px}.grid{grid-template-columns:1fr;gap:8px}#map{width:100%;max-width:320px;margin:auto}.links{display:grid;grid-template-columns:1fr 1fr}.links button{font-size:12px;gap:5px;padding:5px}.links i{flex-shrink:0}dialog{padding:16px}#open{padding:0 7px}#ride{bottom:220px}}
@@ -132,7 +133,26 @@
    #hud:has(#saddle:not([hidden])) #leap{bottom:12px}
    #hud:has(#saddle:not([hidden])) #label{max-width:calc(50vw - 143px)}
    #hud:has(#saddle:not([hidden])) h1{font-size:clamp(16px,3vw,27px)}
-   #hud:has(#saddle:not([hidden])) #label small{letter-spacing:1px}
+   #hud:has(#saddle:not([hidden])) #label small{display:block;font-size:9px;line-height:1.15;letter-spacing:.6px;text-wrap:balance}
+   #hud:has(#saddle:not([hidden])) h1{margin-top:4px;line-height:1.1}
+ }
+ @media (pointer:coarse) and (max-width:680px) and (min-height:501px){
+   #label{bottom:17px;right:16px}
+   #label small{display:block;font-size:9.5px;letter-spacing:1.6px;line-height:1.25}
+   #label h1{font-size:clamp(21px,5.75vw,26px);margin-top:5px;line-height:1.1;text-wrap:balance}
+ }
+ /* The location and the desktop shortcut strip share a row. Reserve the
+    actual width of the shortcuts, including the current system font. */
+ @media (min-width:1021px) and (min-height:501px) and (pointer:fine){
+   #hud{display:grid;grid-template-columns:minmax(0,1fr) max-content;column-gap:24px;align-items:end}
+   #hud #label,#hud .help{position:static;grid-row:1;pointer-events:none}
+   #label{grid-column:1;margin:0 0 24px clamp(20px,2vw,32px)}
+   #label h1{font-size:clamp(23px,min(3vw,5vw - 28px),48px);text-wrap:balance;line-height:1.1}
+   #label small{display:block}
+   .help{grid-column:2;margin:0 clamp(20px,2vw,32px) 24px 0}
+ }
+ @media (min-width:681px) and (max-width:1020px) and (min-height:501px) and (pointer:fine){
+   #saddle,#saddle:not([hidden])+#ride,#ride{bottom:152px}
  }
  #leap[hidden],#floors[hidden],#ride[hidden]{display:none}
  #panel .links{max-height:min(480px,54vh);overflow-y:auto;scrollbar-width:thin;padding-right:6px}
